@@ -6,7 +6,7 @@
 <title>ندى السليمان — Motion · Photography · Content</title>
 <meta name="claude:search" content="An Arabic right-to-left portfolio website for a motion graphics designer, photographer and content writer. Visitors watch vertical reel videos of her work in a swipeable film strip, open them in a lightbox with sound, and contact her through a TikTok-style profile card. Berry, pink, sage and mustard palette on cream.">
 <meta name="color-scheme" content="light">
-<meta name="description" content="ملف أعمال ندى السليمان — موشن جرافيك، تصوير احترافي، تصوير منتجات، وكتابة محتوى.">
+<meta name="description" content="ملف أعمال ندى السليمان — موشن جرافيك، تصوير احترافي، تصوير منتجات، تصميم جرافيك، وكتابة محتوى.">
 <meta name="theme-color" content="#7A2E45">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -346,12 +346,13 @@
     <div class="rv">
       <div class="hello">Hello, I'm Nada ✦</div>
       <h1>أصمّم <span class="mark">الحركة</span><br>وأكتب الحكاية</h1>
-      <p class="hero-sub">موشن جرافيك، تصوير احترافي، تصوير منتجات، وكتابة محتوى. كل اللي تتمناه لمشروعك في مكان واحد، وبلمسة تلمع.</p>
+      <p class="hero-sub">موشن جرافيك، تصوير احترافي، تصوير منتجات، تصميم جرافيك، وكتابة محتوى. كل اللي تتمناه لمشروعك في مكان واحد، وبلمسة تلمع.</p>
       <div class="chips">
         <span class="chip c1">Motion</span>
         <span class="chip c2">Photography</span>
         <span class="chip c3">Product Shots</span>
         <span class="chip c4">Content</span>
+        <span class="chip c2">Design</span>
       </div>
       <div class="actions">
         <a href="#works" class="btn btn-main">شوف أعمالي ✦</a>
@@ -404,7 +405,7 @@
       <div class="wrap" style="width:min(1100px,86%)">
         <div class="head rv">
           <div><span class="eyebrow">02 — Services</span><h2>وش أقدر أسوي<br>لمشروعك؟</h2></div>
-          <p>أربع خدمات تكمّل بعض. تقدر تطلب وحدة، أو تخليني أمسك المحتوى كامل من الفكرة للنشر.</p>
+          <p>خمس خدمات تكمّل بعض. تقدر تطلب وحدة، أو تخليني أمسك المحتوى كامل من الفكرة للنشر.</p>
         </div>
         <div class="rows">
           <div class="row rv">
@@ -434,6 +435,13 @@
             <p>سكربتات فيديو، كابشن سوشال ميديا، ونصوص تسويقية تتكلم بلغة جمهورك وتقنعه.</p>
             <span class="arr">←</span>
             <span class="peek"><img src="images/work/alamoud-mori-t.jpg" alt=""></span>
+          </div>
+          <div class="row rv">
+            <span class="n">05</span>
+            <h3>تصميم جرافيك<small>Graphic Design</small></h3>
+            <p>تصاميم طباعة للتيشيرتات والأكواب والمنتجات، وإعلانات ومنيوهات بهوية العلامة.</p>
+            <span class="arr">←</span>
+            <span class="peek"><img src="images/work/riwa-tee-asap-t.jpg" alt=""></span>
           </div>
         </div>
       </div>
@@ -537,6 +545,12 @@ const WORKS = [
   { id:"attendo", type:"video", cat:"motion", title:"أتندو", client:"Attendo",
     desc:"فيديو موشن لسوار ذكي بذكاء اصطناعي تكيّفي يقرأ مؤشرات كل طالبة ويساعد المعلمة تفهم احتياجاتها، لجيل أكثر تركيزًا.",
     src:"videos/attendo.mp4", poster:"images/attendo.jpg" },
+  { id:"riwa", type:"video", cat:"motion", title:"ريوا للطباعة", client:"RIWA Custom Printing",
+    desc:"موشن جرافيك لخدمة الطباعة حسب الطلب: من القطعة الخام للتصميم المطبوع، على التيشيرت والكوب واللوحة.",
+    src:"videos/riwa.mp4", poster:"images/riwa.jpg" },
+  { id:"eleven-cafe", type:"video", cat:"motion", title:"إيلفن كافيه — رجع لكم الأصلي", client:"Eleven Cafe",
+    desc:"فيديو موشن بشخصية كرتونية يحوّل رسائل العملاء لإعلان عن رجوع المنتج الأصلي.",
+    src:"videos/eleven-cafe.mp4", poster:"images/eleven-cafe.jpg" },
   { id:"intro-linkedin", type:"video", cat:"motion", title:"ريل تعريفي", client:"Personal Reel '26",
     desc:"نسخة احترافية من الريل التعريفي، بهوية مختلفة تناسب لينكدإن.",
     src:"videos/nada-intro.mp4", poster:"images/nada-intro.jpg" },
@@ -609,11 +623,26 @@ const WORKS = [
   { id:"alamoud-mori", type:"image", cat:"content", title:"جلسة موري", client:"شركة ومصنع العمود",
     desc:"إعلان لمنتج جلسة خارجية بعنوان «جلسة موري» وشعار «راحة وأناقة.. في كل زاوية».",
     src:"images/work/alamoud-mori.jpg", poster:"images/work/alamoud-mori-t.jpg" },
+  { id:"riwa-tee-asap", type:"image", cat:"design", title:"تيشيرت — رسم ديجيتال", client:"RIWA",
+    desc:"تصميم طباعة تيشيرت برسمة بورتريه ديجيتال وعنوان أحمر عريض.",
+    src:"images/work/riwa-tee-asap.jpg", poster:"images/work/riwa-tee-asap-t.jpg" },
+  { id:"riwa-tee-trilogy", type:"image", cat:"design", title:"تيشيرت — ستايل ألبوم", client:"RIWA",
+    desc:"تصميم طباعة بأسلوب أغلفة الألبومات: صورة أبيض وأسود وتايبوغرافي بسيط.",
+    src:"images/work/riwa-tee-trilogy.jpg", poster:"images/work/riwa-tee-trilogy-t.jpg" },
+  { id:"riwa-tee-portrait", type:"image", cat:"design", title:"تيشيرت — بورتريه", client:"RIWA",
+    desc:"تصميم طباعة بورتريه كامل على تيشيرت أبيض، معروض على علاقة.",
+    src:"images/work/riwa-tee-portrait.jpg", poster:"images/work/riwa-tee-portrait-t.jpg" },
+  { id:"riwa-tee-model", type:"image", cat:"design", title:"تيشيرت على موديل", client:"RIWA",
+    desc:"موكاب لنفس التصميم على موديل عشان يبان شكله وهو ملبوس.",
+    src:"images/work/riwa-tee-model.jpg", poster:"images/work/riwa-tee-model-t.jpg" },
+  { id:"riwa-mug", type:"image", cat:"design", title:"كوب برسمة شخصية", client:"RIWA",
+    desc:"تصميم كوب مطبوع برسمة كرتونية مخصصة.",
+    src:"images/work/riwa-mug.jpg", poster:"images/work/riwa-mug-t.jpg" },
   // مثال صورة:
   // { id:"p1", type:"image", cat:"product", title:"اسم المنتج", client:"العميل", desc:"...", src:"images/product-1.jpg" },
 ];
-const CATS=[{id:"all",l:"الكل"},{id:"motion",l:"موشن"},{id:"photo",l:"تصوير"},{id:"product",l:"منتجات"},{id:"content",l:"محتوى"}];
-const catL=id=>({motion:"موشن جرافيك",photo:"تصوير احترافي",product:"تصوير منتجات",content:"كتابة محتوى"})[id]||"";
+const CATS=[{id:"all",l:"الكل"},{id:"motion",l:"موشن"},{id:"photo",l:"تصوير"},{id:"product",l:"منتجات"},{id:"design",l:"تصميم"},{id:"content",l:"محتوى"}];
+const catL=id=>({motion:"موشن جرافيك",photo:"تصوير احترافي",product:"تصوير منتجات",design:"تصميم جرافيك",content:"كتابة محتوى"})[id]||"";
 const pad=n=>String(n).padStart(2,'0');
 
 const tabs=document.getElementById('tabs'), strip=document.getElementById('strip');
